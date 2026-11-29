@@ -1,0 +1,18 @@
+{
+  "name": "serverprism",
+  "displayName": "ServerPrism",
+  "version": "1.0.0",
+  "description": "Find, price, try and order Minecraft, modpack and game servers from ServerPrism (you confirm and pay in your browser), then manage and troubleshoot them.",
+  "author": {
+    "name": "ServerPrism AB",
+    "url": "https://serverprism.com"
+  },
+  "homepage": "https://serverprism.com/mcp",
+  "license": "MIT",
+  "keywords": ["minecraft", "modpack", "game-server", "hosting", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://serverprism.com/mcp",
+  "supportUrl": "https://serverprism.com/contact",
+  "privacyPolicyUrl": "https://serverprism.com/privacy-policy",
+  "termsOfServiceUrl": "https://serverprism.com/terms-of-service"
+}

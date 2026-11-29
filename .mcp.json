@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "serverprism": {
+      "type": "http",
+      "url": "https://serverprism.com/api/mcp"
+    }
+  }
+}
