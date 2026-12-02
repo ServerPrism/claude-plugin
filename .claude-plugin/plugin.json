@@ -8,8 +8,15 @@
     "url": "https://serverprism.com"
   },
   "homepage": "https://serverprism.com/mcp",
+  "repository": "https://github.com/ServerPrism/claude-plugin",
   "license": "MIT",
-  "keywords": ["minecraft", "modpack", "game-server", "hosting", "mcp"],
+  "keywords": [
+    "minecraft",
+    "modpack",
+    "game-server",
+    "hosting",
+    "mcp"
+  ],
   "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://serverprism.com/mcp",
   "supportUrl": "https://serverprism.com/contact",
