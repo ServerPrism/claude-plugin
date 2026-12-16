@@ -1,8 +1,8 @@
 {
   "name": "serverprism",
   "displayName": "ServerPrism",
-  "version": "1.0.0",
-  "description": "Find, price, try and order Minecraft, modpack and game servers from ServerPrism (you confirm and pay in your browser), then manage and troubleshoot them.",
+  "version": "1.1.0",
+  "description": "Start a free 3-hour Minecraft or modpack server in one prompt, no card, and keep it and its world if you like it. Then find, price and order game servers and always-on AI agent servers (Claude Code, Codex, OpenClaw, Hermes) from ServerPrism, confirmed and paid in your browser, and manage, back up and troubleshoot them.",
   "author": {
     "name": "ServerPrism AB",
     "url": "https://serverprism.com"
@@ -14,6 +14,8 @@
     "minecraft",
     "modpack",
     "game-server",
+    "free-trial",
+    "ai-agent",
     "hosting",
     "mcp"
   ],

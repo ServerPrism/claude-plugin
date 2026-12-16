@@ -1,6 +1,6 @@
 ---
 name: order-game-server
-description: Pick, price and order a ServerPrism game server or Minecraft modpack server with the ServerPrism tools, trial first when the user is unsure. Use when the user wants a new Minecraft, modpack or other game server, asks what one would cost, or wants to keep a free trial server.
+description: Start a free 3-hour Minecraft or modpack server (no card) and keep it if the user likes it, or pick, price and order a ServerPrism game server with the ServerPrism tools. Use when the user wants to start, try, host or order a Minecraft, modpack or other game server, asks what one would cost, or wants to keep a free trial server.
 ---
 
 # Order a ServerPrism game server
@@ -20,9 +20,14 @@ Ask only for what is missing:
 
 Call `find_server_type` with the user's own words (for example "atm 11" or "gtnh"). If `ask_user` is true or `confidence` is `ambiguous`, show the matches and let the user pick. Use `list_versions` when the user wants a specific pack or Minecraft version; otherwise the recommended version is used.
 
-## 3. Offer a free trial when they are unsure
+## 3. Offer the free trial first
 
-If the user is not sure yet and the match says a trial is possible, offer the free 3-hour trial (no card, Minecraft Java, Bedrock and Crossplay). Use `start_trial` only after the user says yes, and pass on any `warning` it returns (for example a pack that needs more memory than the trial has). Follow it with `get_trial_status`. To keep a trial and its world, price and order it with its `trial_service_id`.
+When the user wants to start, try or host a Minecraft or modpack server and the match says a trial is possible, offer the free trial before talking about price, once and without pressure: free for 3 hours, no card, Minecraft Java, Bedrock and Crossplay, one per person every 7 days. The server and its world can be kept afterwards. If the user would rather order straight away, go on to step 4.
+
+- After the user says yes, call `start_trial` with the `server_type` slug from `find_server_type` (and a `location` from `list_locations` if they named a region).
+- Pass on any `warning` it returns in plain words (for example a pack that needs more memory than the trial has). If it answers `trial_blocked`, give the reason and when another trial is possible, and offer to order instead.
+- Follow the setup with `get_trial_status` and give the address to join when it is ready. The server is deleted 8 hours after the trial ends unless it is kept.
+- To keep it and its world: `quote_order` with its `trial_service_id` (step 5), then after a clear yes `create_order` with the same `trial_service_id` (step 6). The user confirms and pays in their browser.
 
 ## 4. Size and location
 

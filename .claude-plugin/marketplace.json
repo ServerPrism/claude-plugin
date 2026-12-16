@@ -1,0 +1,15 @@
+{
+  "name": "serverprism",
+  "description": "The ServerPrism plugin: free Minecraft trial servers, game and AI agent server ordering and management.",
+  "owner": {
+    "name": "ServerPrism AB",
+    "url": "https://serverprism.com"
+  },
+  "plugins": [
+    {
+      "name": "serverprism",
+      "source": "./",
+      "description": "Free 3-hour Minecraft and modpack trial servers, game server and AI agent server ordering and management from ServerPrism."
+    }
+  ]
+}
